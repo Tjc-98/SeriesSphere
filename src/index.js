@@ -1,5 +1,5 @@
 import React from "react";
-import ReactDOM from "react-dom";
+import { createRoot } from "react-dom/client";
 import App from "./App";
 import firebaseConfig from "./js/firebaseConfig";
 import AnimeModel from "./js/AnimeModel";
@@ -9,5 +9,6 @@ import 'bootstrap/dist/css/bootstrap.min.css';
 const animeModel = new AnimeModel();
 const userModel = new UserModel({ animeModel: animeModel });
 
-ReactDOM.render(<App animeModel={animeModel} userModel={userModel} />, document.getElementById("app"));
+const root = createRoot(document.getElementById("app"));
+root.render(<App animeModel={animeModel} userModel={userModel} />);
 
