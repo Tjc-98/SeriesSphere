@@ -1,5 +1,3 @@
-![CI](https://github.com/SeriesSphere/seriessphere/actions/workflows/ci.yml/badge.svg)
-
 # SeriesSphere
 
 A React web app for discovering and tracking anime series. Browse trending shows, search by title, view details with trailers, and maintain a personal watchlist — backed by Firebase auth and a real-time database.
